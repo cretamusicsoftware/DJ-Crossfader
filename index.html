@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>DJ Crossfader</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="deck-app">
+    <h1>DJ Crossfader javascript</h1>
+
+    <div class="decks">
+      <div class="deck">
+        <h2>Deck A</h2>
+        <input type="file" id="fileA" accept="audio/*">
+        <div class="kills">
+          <button data-deck="A" data-band="low">LOW</button>
+          <button data-deck="A" data-band="mid">MID</button>
+          <button data-deck="A" data-band="high">HIGH</button>
+        </div>
+      </div>
+
+      <div class="deck">
+        <h2>Deck B</h2>
+        <input type="file" id="fileB" accept="audio/*">
+        <div class="kills">
+          <button data-deck="B" data-band="low">LOW</button>
+          <button data-deck="B" data-band="mid">MID</button>
+          <button data-deck="B" data-band="high">HIGH</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="crossfader">
+      <input type="range" id="fader" min="0" max="1" step="0.001" value="0.5">
+      <span>CROSSFADER</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
